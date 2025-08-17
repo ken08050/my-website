@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>まるっと丸投げであなたと講座生さんの満足度が上がる秘訣</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Hiragino Sans', 'ヒラギノ角ゴシック', 'Yu Gothic', '游ゴシック', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* ヘッダー */
+        .header {
+            background: #ffffff;
+            color: #333;
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 3px solid #e0e0e0;
+        }
+        
+        .header .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #666;
+            font-weight: bold;
+        }
+        
+        .header h1 {
+            font-size: 1.6rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.3;
+            color: #333;
+        }
+        
+        .highlight-box {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 900px;
+        }
+        
+        .highlight-box h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .highlight-box p {
+            font-size: 1.0rem;
+            line-height: 1.7;
+            color: #555;
+        }
+        
+        .offer-box {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+        
+        .offer-box h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        /* CTA ボタン */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #2196F3, #1976D2);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(33, 150, 243, 0.4);
+            background: linear-gradient(45deg, #1976D2, #1565C0);
+        }
+        
+        /* セクション */
+        .section {
+            padding: 60px 0;
+            background: white;
+            margin: 40px 0;
+            border-radius: 15px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .section h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+            position: relative;
+        }
+        
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #666;
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+        
+        /* 悩み・課題セクション */
+        .problems-list {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+        
+        .problem-item {
+            background: #f8f9fa;
+            border-left: 5px solid #e74c3c;
+            padding: 20px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        /* 実績セクション */
+        .testimonials-list {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+        
+        .testimonial-item {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-item .family-name {
+            color: #333;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-item .comment {
+            color: #555;
+            font-style: italic;
+            line-height: 1.6;
+            overflow: hidden;
+        }
+        
+        /* プログラム詳細 */
+        .program-detail {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .program-detail h3 {
+            color: #333;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .program-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .step-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .step-number {
+            background: #666;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .step-card h4 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .step-card p {
+            color: #555;
+        }
+        
+        /* 開発者紹介 */
+        .developer-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .developer-content {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .developer-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+        
+        .developer-info h3 {
+            color: #333;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .developer-info .title {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .developer-info p {
+            color: #555;
+        }
+        
+        .achievement-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .achievement-list li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+            color: #555;
+        }
+        
+        .achievement-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #666;
+            font-weight: bold;
+        }
+        
+        /* パラダイムシフト */
+        .paradigm-shift {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .paradigm-shift h3 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .paradigm-shift .old-way {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border: 2px solid #e74c3c;
+            border-left: 8px solid #e74c3c;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .paradigm-shift .new-way {
+            background: white;
+            color: #333;
+            padding: 20px;
+            border: 2px solid #2196F3;
+            border-left: 8px solid #2196F3;
+            border-radius: 10px;
+        }
+        
+        /* 価格セクション */
+        .price-section {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .price-section h3 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .price-highlight {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .original-price {
+            text-decoration: line-through;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .special-price {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 2rem;
+        }
+        
+        /* フッター */
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+        
+        /* レスポンシブ */
+        @media (max-width: 768px) {
+            .header .subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            
+            .developer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .section {
+                margin: 20px 0;
+                padding: 40px 0;
+            }
+            
+            .program-steps {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+        
+        .center {
+            text-align: center;
+        }
+        
+        .text-large {
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        
+        .mb-30 {
+            margin-bottom: 30px;
+        }
+        
+        .limited-badge {
+            background: transparent;
+            color: #e74c3c;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .text-only-cta {
+            color: #e74c3c;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 5px 0;
+            display: block;
+            text-decoration: none;
+        }
+        
+        /* アクセント要素 */
+        .accent-border {
+            border-left: 5px solid #2196F3;
+            padding-left: 15px;
+        }
+        
+        .highlight-text {
+            background: linear-gradient(transparent 60%, #ffeb3b 60%);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="container">
+            <p class="subtitle">あなたの労力が一切増えずに<br>クライアントの満足度が上がったら最高じゃないですか？</p>
+            <h1>まるっと丸投げであなたと講座生さんの<br>満足度が上がる秘訣</h1>
+            
+            <div class="highlight-box">
+                <p><strong>商材手配～サポートまで全て僕が請け負います</strong><br>
+                原木栽培という伝統的な技術と現代的な体験学習を組み合わせ、<br>
+                90cm原木を半分ずつ使用した革新的な体験システム。</p>
+                
+                <p style="margin-top: 15px;"><strong>1年間管理した100%体験保証</strong><br>
+                半分（45cm）は芽出し直前まで私が手を加え到着後すぐに観察スタート<br>
+                半分（45cm）はお客様が独自チャレンジで本格栽培体験</p>
+                
+                <p style="margin-top: 15px;">この二重体験により、確実な成功体験と本物の学びを同時に提供します。</p>
+            </div>
+            
+            <div class="offer-box">
+                <h3>🍄 日本で3％しかいない原木栽培農家直伝<br>【一度で二度美味しい】親子で考え・観察・味わう<br>プレミアム体験型プログラム</h3>
+            </div>
+            
+            <div class="center">
+                <div class="text-only-cta">体験キットで「親子が夢中になる学び体験」を今すぐ手に入れてください！</div>
+                <a href="#contact" class="cta-button">「特別価格4,400円に興味あり！」<br>まずは無料相談へ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 課題・悩みセクション -->
+    <section class="section">
+        <div class="container">
+            <h2>差別化に苦戦していませんか？</h2>
+            <div class="problems-list">
+                <div class="problem-item">講座の内容が他と似てしまい、差別化できない...</div>
+                <div class="problem-item">「座学」だと子どもが集中してくれない...</div>
+                <div class="problem-item">親子向けプログラムに新しい切り口がほしい...</div>
+                <div class="problem-item">リピーターを増やす仕組みが作れない...</div>
+                <div class="problem-item">他のコーチや講師との差別化ポイントが見つからない...</div>
+                <div class="problem-item">体験型にしたいけど、どうすればいいかわからない...</div>
+                <div class="problem-item">参加者の満足度を上げる方法が知りたい...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 実績セクション -->
+    <section class="section">
+        <div class="container">
+            <h2>体験でやる気引き出します！</h2>
+            <div class="testimonials-list">
+                <div class="testimonial-item">
+                    <div class="family-name">Tさんご家族</div>
+                    <p class="comment">最初は不安そうなお子さんも⋯はい！笑顔全開の素敵な笑顔に</p>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="family-name">Iさんご家族</div>
+                    <p class="comment">お子さんが自分から進んで行動<br>自然に触れ合い"親が満足"</p>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="family-name">Tさん親子</div>
+                    <p class="comment">気づけば息子さんがはじめましてのお友達に話しかけていたり</p>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="family-name">Mさん親子</div>
+                    <p class="comment">お友達も娘さんも楽しんでご参加頂きました</p>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="family-name">参加者の皆様</div>
+                    <p class="comment">自発的に質問したり<br>得意気に収穫方法教えてくれたり　笑<br>年代問わず楽しんで頂けました！</p>
+                </div>
+            </div>
+            
+            <div class="center">
+                <div class="text-only-cta">「特別価格で今すぐ手に入れてください！」</div>
+                <a href="#contact" class="cta-button">「特別価格4,400円に興味あり！」<br>まずは無料相談へ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- プログラム詳細 -->
+    <section class="section">
+        <div class="container">
+            <h2>日本で3％しかいない原木栽培農家直伝<br>親子で考え・観察・味わう体験型プログラム<br>7days体験キットとは？</h2>
+            
+            <div class="program-detail">
+                <h3>講師・コーチが1回の体験型プログラムで2回の体験価値を提供できる<br>成功確実＋本格チャレンジの二重体験メソッドとは？</h3>
+                
+                <p class="text-large center mb-30 accent-border">
+                    高額な教材や専門知識は一切不要。<br>
+                    1本の原木を半分ずつ使用することで、一度で二度美味しい二重体験<br>
+                    <span class="highlight-text">100%成功保証の安心体験と本格農業チャレンジを同時に提供</span>する革新的手法と、親子が自然に学びを深める仕組みです。
+                </p>
+                
+                <div class="program-steps">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>「食って大事だよね」そんな確実なアプローチも可能に！</h4>
+                        <p>農業知識がなくても1週間で本格的な体験型プログラムを導入でき、参加者満足度を劇的に向上させられる秘密</p>
+                    </div>
+                    
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>完全サポート体制</h4>
+                        <p>発送からアフターケアまで全て僕が担当し、1年かけて収穫寸前まで育成した原木をお届け。あなたは自分の講座運営に集中するだけで、"ここでしか体験できない"価値を参加者に提供できる完全サポートシステム</p>
+                    </div>
+                    
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>圧倒的差別化実現</h4>
+                        <p>なぜ菌床栽培でも一般原木農家でも真似できない差別化を実現し、参加者が『ここでしか体験できない！』と喜ぶのか？</p>
+                    </div>
+                </div>
+                
+                <p class="text-large center">
+                    多くの体験プログラムが似たり寄ったりになる中、なぜ原木栽培体験だけは圧倒的な差別化を実現できるのか？<br>
+                    菌床栽培との根本的違い、一般原木農家では不可能な収穫コントロール技術、そして参加者が心から喜ぶ理由を、<span class="highlight-text">5年間25万点の出荷実績</span>に基づいて詳細に解説します。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- モニター価格説明 -->
+    <section class="section">
+        <div class="container">
+            <h2>モニター価格で提供する理由</h2>
+            <div class="price-section">
+                <h3>理由は2つあります</h3>
+                <div style="text-align: left; max-width: 800px; margin: 0 auto;">
+                    <p style="margin-bottom: 25px; font-size: 1.1rem; line-height: 1.8;" class="accent-border">
+                        <strong>1つ目は、</strong>原木栽培体験を講座商材として本格展開する前に、実際の講師・コーチの方々にテストしていただき、効果を検証したいということ。
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;" class="accent-border">
+                        <strong>2つ目は、</strong>モニター期間中に集まった貴重な体験データや参加者の声をもとに、さらにプログラムをブラッシュアップし、より価値の高いサービスに仕上げたいという思いがあるからです。
+                    </p>
+                    <p style="margin-top: 25px; font-size: 1.1rem; line-height: 1.8;">
+                        モニター価格での提供は限定期間・限定数量となりますので、この機会にぜひお試しください。
+                    </p>
+                </div>
+                
+                <div class="price-highlight">
+                    <p class="original-price">通常価格：11,000円（税込み・送料込み）</p>
+                    <p class="special-price">開発段階での特別価格：4,400円（税込み・送料込み）</p>
+                    <p style="color: #e74c3c; font-weight: bold; margin-top: 10px; font-size: 1.5rem;">
+                        つまり今なら<span class="highlight-text">6,600円以上もお得</span>になるため、<br><span style="font-size: 2rem;">この機会に試さないのは確実に損です！</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 開発者紹介 -->
+    <section class="developer-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px; color: #333;">体験型プログラムの提供者</h2>
+            <div class="developer-content">
+                <div class="developer-image">🍄</div>
+                <div class="developer-info">
+                    <h3>山本健士朗</h3>
+                    <p class="title">日本で3％の原木栽培しいたけ農家<br>体験型農業プログラム提供者</p>
+                    
+                    <ul class="achievement-list">
+                        <li>日本でたった3％しかいない原木栽培でしいたけ生産</li>
+                        <li>過去5年間で25万点の販売実績</li>
+                        <li>累計30,000本の原木を管理</li>
+                        <li>百貨店等への安定納品実績</li>
+                    </ul>
+                    
+                    <p style="margin-top: 20px; line-height: 1.7;">
+                        親の本音、欲求とはなにか？それは子どもが自発的に勝手にやってくれることです。<br>
+                        『やりなさい』と言わなくても夢中になり、自分から質問してきて、気づいたら親子で盛り上がっている。<br>
+                        そんな理想的な体験を届けるため、現役で原木栽培を続けながらも、コーチ・講師と連携した体験プログラム開発者としての活動範囲を広げています。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- パラダイムシフト -->
+    <section class="paradigm-shift">
+        <div class="container">
+            <h3>知育玩具・知育駄菓子<br>既視感のある方法で満足いかないクライアントがあなたを頼ってきているはず！<br>なのに⋯</h3>
+            
+            <div class="old-way">
+                <h4>❌ 従来の課題</h4>
+                <p>クライアントに成果を出してあげたいという想いと<br>増え続けるライバルとの差別化に困っている⋯</p>
+            </div>
+            
+            <div style="font-size: 2rem; margin: 20px 0;">⬇️</div>
+            
+            <div class="new-way">
+                <h4>✅ 理想の未来</h4>
+                <p>では、あなたが他にない価値を提供してクライアントに喜ばれる存在になれたら？<br>「先生」という理想の未来に1日でも早くたどり着くことができたら最高じゃないですか？</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最終オファー -->
+    <section class="section">
+        <div class="container center">
+            <div style="background: #f8f9fa; padding: 40px; border-radius: 15px; border: 3px solid #2196F3;">
+                <h2 style="color: #333; margin-bottom: 30px;">🍄 最終オファー 🍄</h2>
+                <p class="text-large mb-30">
+                    <strong>商材手配～サポートまで全て僕が請け負い</strong><br>
+                    <strong>生きていく上で欠かせない「食」と絡めたこの商材</strong><br>
+                    <strong>さらに！100%体験保証付きなんて　笑</strong>
+                </p>
+                
+                <div style="font-size: 1.8rem; color: #333; font-weight: bold; margin: 30px 0;">
+                    この条件なら⋯やらない理由が見つからないですね！
+                </div>
+                
+                <div class="text-only-cta">「特別価格で今すぐ手に入れてください！」</div>
+                <a href="#contact" class="cta-button" id="contact">「特別価格4,400円に興味あり！」<br>まずは無料相談へ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 緊急性 -->
+    <section class="section" style="background: #f8f9fa; border: 2px solid #e0e0e0;">
+        <div class="container center">
+            <h2 style="color: #333;">季節限定＋開発初期の特別提供のため<br>数量限定今すぐお申し込みください！</h2>
+            <div class="limited-badge">＼限定モニター募集中／</div>
+            <a href="#contact" class="cta-button">「特別価格4,400円に興味あり！」<br>まずは無料相談
